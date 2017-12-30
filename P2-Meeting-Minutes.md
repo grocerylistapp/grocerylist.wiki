@@ -1,3 +1,9 @@
+# 12/30/17 - Hari & Vinu Call Agenda
+1. Review UX workflow based on Instacart app
+2. Review Vinu's automation
+3. Discuss wireframe
+4. Avinash's light background UI sample status
+
 # 12/28/17 - Hari & Vinu Call
 
 ### Agenda
