@@ -1,3 +1,7 @@
+# 01/02/18 - Hari & Vinu Call Agenda
+1. M1 and M2 plan review
+
+
 # 12/30/17 - Hari & Vinu Call Agenda
 1. Review UX workflow based on Instacart app
 2. Review Vinu's automation
