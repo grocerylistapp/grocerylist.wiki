@@ -1,3 +1,12 @@
+# 01/08/18 - Hari & Vinu Call Agenda
+M1 Review and M2 Plan
+-Hari's Progress on GCP Linux Instance
+-Vinu - base buidl with homepage
+-Udayan - store module start
+-Syam - wireframe w/instacart in mind
+-Avinash - theme components for using on mobile
+
+
 # 01/02/18 - Hari & Vinu Call Agenda
 1. M1 and M2 plan review
 
