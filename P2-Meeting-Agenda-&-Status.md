@@ -2,7 +2,7 @@
 M1 Review and M2 Plan
 
 * -Hari's Progress on GCP Linux Instance
-* -Vinu - base buidl with homepage
+* -Vinu - base build with homepage
 * -Udayan - store module start
 * -Syam - wireframe w/instacart in mind
 * -Avinash - theme components for using on mobile
